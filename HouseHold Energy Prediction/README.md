@@ -35,7 +35,7 @@ To run the analysis:
 
 ## File Structure
 
-- `Dataset.zip`: Dataset containing data, unzip it.
+- `household_consumption_data.csv`: Dataset containing household consumption data.
 - `README.md`: Overview of the project, steps performed, and instructions for running the analysis.
 - `requirements.txt`: Text file containing a list of Python packages required to run the code.
 - `project-code.ipynb`: Contains the code for data preprocessing and analysis.
